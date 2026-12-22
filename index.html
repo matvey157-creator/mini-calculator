@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мини-калькулятор</title>
+</head>
+<body>
+    <main>
+        <h1>Мини-калькулятор</h1>
+        <form id="calculator">
+            <label>Первое число
+                <input id="first" inputmode="decimal" placeholder="12,5" required>
+            </label>
+            <label>Действие
+                <select id="operation">
+                    <option value="+">+ Сложение</option>
+                    <option value="-">− Вычитание</option>
+                    <option value="*">× Умножение</option>
+                    <option value="/">÷ Деление</option>
+                </select>
+            </label>
+            <label>Второе число
+                <input id="second" inputmode="decimal" placeholder="2" required>
+            </label>
+            <div class="buttons">
+                <button type="submit">Вычислить</button>
+                <button type="reset">Сбросить</button>
+            </div>
+            <div class="screen">
+                Результат
+                <output id="result" for="first operation second" aria-live="polite">—</output>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
